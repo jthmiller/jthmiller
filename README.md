@@ -14,3 +14,9 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+I am a molecular ecologist and bioinformatician who uses environmental DNA (eDNA) to monitor biodiversity and wildlife. I am a Research Assistant Professor in the Department of Molecular, Cellular, & Biomedical Sciences at the University of New Hampshire, where I run a lab focused on eDNA metabarcoding and teach graduate bioinformatics.
+
+My current research connects molecular monitoring tools to applied conservation and resource management questions across New England's forests, lakes, rivers, and estuaries. Projects include tracking fish communities before and after dam removal, coastal and estuarine fish monitoring in the Gulf of Maine, low-cost eDNA sampling tools for citizen-science lake monitoring, and passive sampling of forest biodiversity from spider webs and air. I also develop and test bioinformatic pipelines for amplicon data, with a focus on how systematic artifacts in ASV inference affect biodiversity estimates.
+
+You can read more about my work on my lab website.
